@@ -1,16 +1,26 @@
-# Task: JSON User Summary
+# Task: JSON User Statistics
 
-Input file: /app/input.txt
+## Objective
+Compute basic statistics from a JSON array of user objects.
 
-The file contains a JSON array of user objects with keys:
-- id (int)
-- name (string)
-- age (int)
-- active (bool)
-- country (string)
+## Input
+The input file is located at:
 
-Compute and write output JSON to /app/output.txt:
-- total_users
-- active_users
-- average_age (rounded to 2 decimals)
+
+It contains a JSON array of user objects. Each object has the following fields:
+
+- `id` (int)  
+- `name` (string)  
+- `age` (int)  
+- `active` (bool)  
+- `country` (string)  
+
+Example input:
+
+```json
+[
+  {"id":1,"name":"Alice","age":30,"active":true,"country":"IN"},
+  {"id":2,"name":"Bob","age":25,"active":false,"country":"US"},
+  {"id":3,"name":"Charlie","age":28,"active":true,"country":"IN"}
+]
 
